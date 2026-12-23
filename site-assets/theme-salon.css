@@ -1,0 +1,10 @@
+@font-face{font-family:"Nunito Sans";font-weight:400;font-display:swap;src:url(fonts/nunito-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:600;font-display:swap;src:url(fonts/nunito-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:700;font-display:swap;src:url(fonts/nunito-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:600;font-display:swap;src:url(fonts/playfair-display-latin-600-normal.woff2) format("woff2")}
+body{font-family:"Nunito Sans",system-ui,sans-serif}
+h1,h2,h3,.h3,.brand,.footer-name{font-family:"Playfair Display",Georgia,serif}
+.brand{font-size:1rem;line-height:1.2}
+.card{border-radius:16px}
+.section.soft{background:color-mix(in srgb,var(--primary) 10%,var(--bg))}
+.hero-img{object-position:68% 30%}
