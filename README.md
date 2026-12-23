@@ -1,5 +1,7 @@
-# Demo · M.R. Hair Studio
+# Demo · M.R. Hair Studio - Family Salon
 
-Demo statica per GitHub Pages: Settings → Pages → Deploy from a branch → `main` / `(root)`.
+Sito con dashboard del titolare: login (codice demo `1234`), calendario degli appuntamenti, richieste e modifica di testi, servizi, orari, foto, recensioni e colori.
 
-Contenuti, prezzi, contatti e recensioni sono di esempio. Prenotazioni e richieste sono simulate.
+Tutto gira nel browser: i dati restano su chi la prova. Pulsante **Demo** in basso a sinistra per guida e "Ricomincia da capo".
+
+Rigenerata con `demo_pages/build.py` del progetto PrenotaBase.

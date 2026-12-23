@@ -1,0 +1,20 @@
+@font-face{font-family:"Nunito Sans";font-weight:400;font-display:swap;src:url(fonts/nunito-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:600;font-display:swap;src:url(fonts/nunito-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:700;font-display:swap;src:url(fonts/nunito-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+:root{--bg:#f7f3ea;--surface:#fdfbf6;--text:#2f332a;--muted:#62665a;--soft:#e9e8d8;--border:#dcd8c8}
+body{font-family:"Nunito Sans",system-ui,sans-serif}
+h1,h2,h3,.h3,.brand,.footer-name{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+h1{font-size:clamp(2.6rem,9vw,4.8rem);line-height:1.05}
+h2{font-size:clamp(2rem,6vw,2.8rem)}
+h3,.h3{font-size:1.5rem;font-weight:600}
+.brand{font-size:1.45rem;font-weight:600}
+.btn,.filter{border-radius:4px}
+.card,.gallery a,.about-img,.map{border-radius:4px}
+.hero{min-height:calc(100svh - 92px)}
+.cta-band{background:#3f5139;color:#f7f3ea}
+.cta-band h2{color:#f7f3ea}
+.cta-band .btn{background:#f7f3ea;border-color:#f7f3ea;color:#2f332a}
+.gallery a{aspect-ratio:4/5}
+.action-book{flex:2}
