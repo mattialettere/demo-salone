@@ -5,3 +5,5 @@ Sito con dashboard del titolare: login (codice demo `1234`), calendario degli ap
 Tutto gira nel browser: i dati restano su chi la prova. Pulsante **Demo** in basso a sinistra per guida e "Ricomincia da capo".
 
 Rigenerata con `demo_pages/build.py` del progetto PrenotaBase.
+
+Codice della dashboard demo: `1234`.
